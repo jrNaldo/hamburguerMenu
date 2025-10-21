@@ -1,0 +1,76 @@
+@charset "UTF-8";
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+main{
+    padding: 22px;
+}
+
+.nav-menu{
+    background-color: #333;
+    padding: 10px;
+    color: white;
+    position: relative;
+}
+
+.menu{
+    background-color: #444;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.hamburguer-button .icon{
+    display: inline-block;
+    width: 30px;
+    text-align: center;
+}
+
+.hamburguer-button[aria-expanded="false"] .icon::before{
+    content: "\2630";
+}
+
+.hamburguer-button[aria-expanded="true"] .icon::before{
+    content: "\2715";
+}
+
+.hamburguer-button{
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    padding: 14px;
+    cursor: pointer;
+}
+
+.menu li a{
+    color: white;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+}
+
+.menu li a:hover,
+.menu li a:focus{
+    background-color: #555;
+}
+
+@media (min-width: 768px){
+
+    .hamburguer-button{
+        display: none;
+    }
+
+    .menu{
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        justify-content: space-around;
+        align-items: center;
+    }
+    
+}
