@@ -45,6 +45,20 @@ main{
     font-size: 24px;
     padding: 14px;
     cursor: pointer;
+    display: block;
+}
+
+.hamburguer-button-js-enabled + .menu{
+    display: flex;
+    position: absolute;
+    width: calc(100% - 30px);
+    left: 15px;
+    top: 60px;
+    flex-direction: column;
+}
+
+.hamburguer-button-js-enabled + .menu-closed{
+    display: none;
 }
 
 .menu li a{
@@ -65,7 +79,8 @@ main{
         display: none;
     }
 
-    .menu{
+    .hamburguer-button-js-enabled + .menu{
+        position: static;
         display: flex;
         flex-direction: row;
         width: auto;
